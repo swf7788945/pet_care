@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">沐爪宠物洗护到店地图</title>
+  <desc id="desc">门店位于暖爪路八十八号，从地铁二号口步行约五分钟，附近有静安公园和公共停车场。</desc>
+  <defs>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#17372f" flood-opacity=".14"/>
+    </filter>
+    <pattern id="paper" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="7" r="1" fill="#17372f" opacity=".025"/>
+      <circle cx="27" cy="25" r=".8" fill="#f39b67" opacity=".04"/>
+    </pattern>
+    <style>
+      text{font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;fill:#17372f}
+      .road-label{font-size:34px;font-weight:800;letter-spacing:6px}
+      .label{font-size:28px;font-weight:800}
+      .small{font-size:22px;font-weight:700}
+      .building{fill:#fffdf8;stroke:#d8ded6;stroke-width:3}
+      .window{fill:#dff2e8}
+      .tree{fill:#70a58b}
+      .tree2{fill:#a7c89e}
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="#fffaf1"/>
+  <rect width="1600" height="900" fill="url(#paper)"/>
+
+  <!-- Park -->
+  <path d="M0 0H540V315L420 365H0Z" fill="#dff2e8"/>
+  <path d="M0 255C150 165 285 310 505 102" fill="none" stroke="#fffdf8" stroke-width="24"/>
+  <path d="M70 0C135 98 176 155 235 315" fill="none" stroke="#fffdf8" stroke-width="18"/>
+  <ellipse cx="292" cy="150" rx="90" ry="55" fill="#9bd8d2"/>
+  <g>
+    <circle class="tree" cx="72" cy="75" r="28"/><rect x="68" y="94" width="8" height="28" rx="4" fill="#956d49"/>
+    <circle class="tree2" cx="168" cy="184" r="34"/><rect x="164" y="205" width="8" height="30" rx="4" fill="#956d49"/>
+    <circle class="tree" cx="385" cy="78" r="31"/><rect x="381" y="99" width="8" height="29" rx="4" fill="#956d49"/>
+    <circle class="tree2" cx="449" cy="245" r="29"/><rect x="445" y="264" width="8" height="28" rx="4" fill="#956d49"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="74" y="102" width="235" height="62" rx="31" fill="#17372f"/>
+    <text x="116" y="144" font-size="29" font-weight="900" fill="#fff">静安公园</text>
+    <circle cx="103" cy="133" r="14" fill="#fff"/>
+    <path d="M103 122v22m-8-12 8 7 8-7" stroke="#2f715f" stroke-width="3" fill="none"/>
+  </g>
+
+  <!-- River -->
+  <path d="M1495-20C1438 130 1545 255 1490 420S1430 710 1504 930" fill="none" stroke="#8fd4d4" stroke-width="82"/>
+  <path d="M1495-20C1438 130 1545 255 1490 420S1430 710 1504 930" fill="none" stroke="#d7f0ed" stroke-width="8" stroke-dasharray="15 18"/>
+
+  <!-- City blocks -->
+  <g stroke="#e6ded0" stroke-width="3" fill="#f6efe3">
+    <rect x="590" y="42" width="255" height="170" rx="24"/>
+    <rect x="885" y="42" width="295" height="170" rx="24"/>
+    <rect x="1215" y="42" width="215" height="170" rx="24"/>
+    <rect x="610" y="360" width="250" height="185" rx="24"/>
+    <rect x="900" y="360" width="310" height="185" rx="24"/>
+    <rect x="1235" y="360" width="190" height="185" rx="24"/>
+    <rect x="35" y="625" width="300" height="220" rx="24"/>
+    <rect x="375" y="625" width="285" height="220" rx="24"/>
+    <rect x="700" y="625" width="280" height="220" rx="24"/>
+    <rect x="1015" y="625" width="410" height="220" rx="24"/>
+  </g>
+
+  <!-- Buildings -->
+  <g>
+    <g transform="translate(630 70)"><rect class="building" width="92" height="105" rx="8"/><path class="window" d="M18 20h18v18H18zm38 0h18v18H56zM18 52h18v18H18zm38 0h18v18H56z"/></g>
+    <g transform="translate(744 88)"><rect class="building" width="70" height="88" rx="8"/><path class="window" d="M14 18h15v15H14zm29 0h15v15H43zM14 46h15v15H14zm29 0h15v15H43z"/></g>
+    <g transform="translate(928 72)"><rect class="building" width="105" height="110" rx="8"/><path class="window" d="M20 21h17v17H20zm35 0h17v17H55zm-35 34h17v17H20zm35 0h17v17H55z"/></g>
+    <g transform="translate(1060 95)"><rect class="building" width="86" height="88" rx="8"/><path class="window" d="M17 18h16v16H17zm34 0h16v16H51zM17 46h16v16H17zm34 0h16v16H51z"/></g>
+    <g transform="translate(1248 71)"><rect class="building" width="145" height="111" rx="8"/><path class="window" d="M22 22h19v18H22zm38 0h19v18H60zm38 0h19v18H98zM22 57h19v18H22zm38 0h19v18H60zm38 0h19v18H98z"/></g>
+    <g transform="translate(647 397)"><rect class="building" width="170" height="112" rx="8"/><path class="window" d="M22 24h22v20H22zm43 0h22v20H65zm43 0h22v20h-22zM22 62h22v20H22zm43 0h22v20H65zm43 0h22v20h-22z"/></g>
+    <g transform="translate(1268 400)"><rect class="building" width="125" height="110" rx="8"/><path class="window" d="M20 22h20v18H20zm39 0h20v18H59zm39 0h20v18H98zM20 58h20v18H20zm39 0h20v18H59zm39 0h20v18H98z"/></g>
+  </g>
+
+  <!-- Roads -->
+  <path d="M515 280C760 270 1010 270 1480 300" fill="none" stroke="#fff" stroke-width="108"/>
+  <path d="M515 280C760 270 1010 270 1480 300" fill="none" stroke="#e7dfd2" stroke-width="3"/>
+  <path d="M530 205C550 390 545 545 520 900" fill="none" stroke="#fff" stroke-width="105"/>
+  <path d="M530 205C550 390 545 545 520 900" fill="none" stroke="#e7dfd2" stroke-width="3"/>
+  <text class="road-label" x="775" y="262" transform="rotate(1 775 262)">暖爪路</text>
+  <text class="road-label" x="565" y="400" transform="rotate(88 565 400)">安宁街</text>
+
+  <!-- Metro -->
+  <g filter="url(#shadow)" transform="translate(112 665)">
+    <rect width="245" height="94" rx="24" fill="#fffdf8" stroke="#17372f" stroke-width="4"/>
+    <circle cx="58" cy="47" r="31" fill="#2f715f"/>
+    <text x="49" y="58" font-size="34" font-weight="900" fill="#fff">2</text>
+    <text class="label" x="103" y="57">地铁 2 号口</text>
+  </g>
+
+  <!-- Route -->
+  <path d="M355 713C490 710 565 650 617 566S690 500 880 500 940 475 995 410" fill="none" stroke="#f39b67" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 28"/>
+  <path d="M980 418l18-28 14 31" fill="#f39b67"/>
+  <g filter="url(#shadow)">
+    <rect x="635" y="554" width="245" height="66" rx="33" fill="#f39b67"/>
+    <text x="688" y="598" font-size="27" font-weight="900" fill="#fff">步行约 5 分钟</text>
+  </g>
+
+  <!-- Shop -->
+  <g filter="url(#shadow)">
+    <path d="M994 357c-45-45-65-78-65-112 0-53 43-96 96-96s96 43 96 96c0 34-20 67-65 112l-31 35z" fill="#f39b67"/>
+    <circle cx="1025" cy="244" r="42" fill="#fffaf1"/>
+    <circle cx="1007" cy="230" r="8" fill="#f39b67"/><circle cx="1043" cy="230" r="8" fill="#f39b67"/>
+    <circle cx="995" cy="248" r="8" fill="#f39b67"/><circle cx="1055" cy="248" r="8" fill="#f39b67"/>
+    <path d="M1025 248c-18 0-31 17-27 31 4 13 17 12 27 6 10 6 23 7 27-6 4-14-9-31-27-31z" fill="#f39b67"/>
+  </g>
+  <g transform="translate(912 388)" filter="url(#shadow)">
+    <rect width="225" height="142" rx="14" fill="#fffdf8" stroke="#17372f" stroke-width="4"/>
+    <path d="M0 38h225v42H0z" fill="#f39b67"/>
+    <path d="M0 38h45v42H0zm90 0h45v42H90zm90 0h45v42h-45z" fill="#ffd56a"/>
+    <rect x="24" y="80" width="177" height="62" fill="#dff2e8"/>
+    <rect x="82" y="80" width="62" height="62" fill="#fffaf1" stroke="#17372f" stroke-width="3"/>
+    <text x="28" y="29" font-size="22" font-weight="900">🐾 沐爪 MU PAW</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1138" y="196" width="302" height="112" rx="24" fill="#fffdf8" stroke="#f39b67" stroke-width="5"/>
+    <text x="1180" y="244" font-size="32" font-weight="900" fill="#f07838">沐爪 MU PAW</text>
+    <text x="1180" y="281" font-size="25" font-weight="800">暖爪路 88 号</text>
+  </g>
+
+  <!-- Parking -->
+  <g transform="translate(1080 665)" filter="url(#shadow)">
+    <rect width="310" height="154" rx="24" fill="#e9ece8" stroke="#fff" stroke-width="8"/>
+    <path d="M30 52h250M30 102h250M103 18v118M188 18v118" stroke="#fff" stroke-width="5"/>
+    <circle cx="254" cy="28" r="41" fill="#3877be" stroke="#fff" stroke-width="6"/>
+    <text x="239" y="43" font-size="45" font-weight="900" fill="#fff">P</text>
+    <rect x="28" y="117" width="248" height="56" rx="28" fill="#3877be"/>
+    <text x="72" y="154" font-size="27" font-weight="900" fill="#fff">公共停车场</text>
+  </g>
+
+  <!-- Decorative trees -->
+  <g>
+    <circle class="tree2" cx="605" cy="590" r="19"/><rect x="602" y="604" width="6" height="22" fill="#956d49"/>
+    <circle class="tree" cx="862" cy="580" r="22"/><rect x="859" y="596" width="6" height="22" fill="#956d49"/>
+    <circle class="tree2" cx="1204" cy="573" r="22"/><rect x="1201" y="589" width="6" height="22" fill="#956d49"/>
+    <circle class="tree" cx="1420" cy="610" r="21"/><rect x="1417" y="625" width="6" height="22" fill="#956d49"/>
+  </g>
+</svg>
